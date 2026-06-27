@@ -1,0 +1,194 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F0F2F5;
+    color: #333333;
+    text-align: center;
+}
+
+.title {
+    background-color: #4CAF50;
+    color: white;
+    padding: 2rem 0;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.chat-box {
+    max-width: 800px;
+    height: 400px;
+    margin: 0 auto 20px;
+    padding: 20px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.bubble {
+    max-width: 70%;
+    padding: 12px 15px;
+    margin: 8px 0;
+    border-radius: 15px;
+    text-align: left;
+    word-wrap: break-word;
+}
+
+.bubble.me {
+    align-self: flex-end;
+    background-color: #4CAF50;
+    color: white;
+    border-bottom-right-radius: 5px;
+}
+
+.bubble.other {
+    align-self: flex-start;
+    background-color: #FFFFFF;
+    color: #333333;
+    border: 1px solid #ddd;
+    border-bottom-left-radius: 5px;
+}
+
+.name {
+    font-size: 12px;
+    color: #666666;
+    margin-bottom: 4px;
+}
+
+.bubble.me .name {
+    color: rgba(255,255,255,0.85);
+}
+
+.content {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.time {
+    display: block;
+    margin-top: 4px;
+    font-size: 10px;
+    color: #666666;
+    text-align: right;
+}
+
+.bubble.me .time {
+    color: rgba(255,255,255,0.8);
+}
+
+.chat-form {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+    padding: 0 20px 20px;
+}
+
+.chat-form input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.chat-form button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.chat-form button:hover {
+    background-color: #45A049;
+}
+
+
+
+/* ボタンを囲むコンテナの設定 */
+.back-link-container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;             /* 横並びのレイアウトを有効にする */
+    justify-content: flex-start; /* 中身を左端に寄せる */
+    padding: 10px 20px 30px;    /* 下に少し余白を作る */
+}
+
+/* 戻るボタンのデザイン */
+.back-btn {
+    display: inline-block;
+    padding: 8px 18px;
+    background-color: #45A049; /* 落ち着いたグレー */
+    color: white !important;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+/* 既存のCSSの末尾に追加 */
+
+/* 編集メニューの基本（普段は隠す） */
+.edit-menu {
+    display: flex;
+    gap: 8px;
+    margin-top: 5px;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+/* 吹き出しにホバーした時だけ表示 */
+.bubble:hover .edit-menu {
+    opacity: 1;
+}
+
+/* 小さなテキストリンク風ボタン */
+.btn-text {
+    background: none;
+    border: none;
+    padding: 0;
+    font-size: 11px;
+    color: rgba(0,0,0,0.4);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.bubble.me .btn-text {
+    color: rgba(255,255,255,0.7);
+}
+
+.btn-text:hover {
+    text-decoration: underline;
+}
+
+.btn-text.delete {
+    color: #ff4d4d;
+}
+
+/* 編集用インラインフォーム */
+.inline-edit-form {
+    display: flex;
+    gap: 5px;
+    margin: 5px 0;
+}
+
+.inline-edit-form input {
+    flex: 1;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    padding: 4px;
+}
+
+.inline-edit-form button {
+    font-size: 10px;
+    padding: 2px 8px;
+    cursor: pointer;
+}
